@@ -1,4 +1,4 @@
-{% set version = "0.9.0" %}
+{% set version = "0.10.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/DataExplorer_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/DataExplorer/DataExplorer_{{ version }}.tar.gz
-  sha256: 199edb3960cc1efc6763beccff702584d9ae70780cac4f004b0f8ac6b0ea0f8b
+  sha256: d46d7f58fdd9c83a8af9ab297469f59f2a1276dc2bf584deb80d632379b810b2
 
 build:
   number: 0
