@@ -3,7 +3,7 @@
 
 package:
   name: r-dataexplorer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d46d7f58fdd9c83a8af9ab297469f59f2a1276dc2bf584deb80d632379b810b2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
